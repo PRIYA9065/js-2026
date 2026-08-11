@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Bubbling Capturing</title>
+    <style>
+        .item{
+            display: flex;
+            width: 200px;
+            border: 1px solid black;
+            border-radius: 5px;
+            
+        }
+
+        .item > span{
+            flex-grow: 1;
+            padding: 10px;
+        }
+        .item >.btn{
+            cursor: pointer;
+            background-color:  gray;
+            
+        }
+
+        #parent{
+            width: 200px;
+            background-color: orange;
+            padding: 20px;
+        }
+
+        #child{
+            background-color: tomato;
+            padding: 20px;
+        }
+        #btn{
+            background-color: blue;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Event bubbling Capturing..</h1>
+    <!-- <button id = "btn">Click here</button> -->
+
+
+    <!-- <div class="item">
+        <span class="btn" id="dec">-</span>
+        <span id = "count">1</span>
+        <span class="btn" id="inc">+</span>
+    </div> -->
+
+    <div id="parent">
+        <div id="child">
+            <div id="btn"></div>
+        </div>
+    </div>
+    <script src="event-bubbling-capturing.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href = "contest.css">
+</head>
+<body>
+    <div class="nav">
+        <h1>Quiz app</h1>
+        <p>Login</p>
+    </div>
+
+    <div class="home">
+        <button onclick="toggleModal()">Start Solving</button>
+    </div>
+    
+    <!--This is popup section to show popup which contains questions type section which we have to ask-->
+    <div class="popup" style="display: none;">
+        <div class="popup-body">
+            <button onclick="toggleModal()">&times</button>
+            <h2>Choose category</h2>
+            <p>Select more than 3 topics to start</p>
+            <form class="categories">
+                <div class = "chips">
+                    <!-- <div class="chip">
+                        <input type="checkbox" value="caterory1" id="category1">
+                        <label for="category1">
+                            <span>Category1</span>
+                            <span>&times</span>
+                        </label>
+                    </div> -->
+                </div>
+
+                <button>Start Quiz</button>
+            </form>
+        </div>
+    </div>
+
+    <!--Other section to show questions..-->
+    <section id = "question-section" style="display: none;">
+        <p id="question-title">Who wrote 'To Kill a Mockingbird'</p>
+        <div class="options" id = "options">
+            <div class = "option">
+                <input type="radio" name="option" id="A">
+                <label for="A">Figma</label>
+            </div>
+
+            <div class = "option">
+                <input type="radio" name="option" id="B">
+                <label for="B">Invision</label>
+            </div>
+
+            <div class = "option">
+                <input type="radio" name="option" id="C">
+                <label for="C">Adobe</label>
+            </div>
+
+            <div class = "option">
+                <input type="radio" name="option" id="D">
+                <label for="D">Sketch</label>
+            </div>
+        </div>
+
+        <!--Button for previous and next move-->
+        <button type="button" onclick="previous()">Previous</button>
+        <button type="button" onclick="next()">Next</button>
+    </section>
+    <script src="contest_question.js"></script>
+    <script src="contest.js"></script>
+</body>
+</html>

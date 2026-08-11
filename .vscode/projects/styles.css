@@ -1,0 +1,59 @@
+.top{
+    display: flex;
+    justify-content: flex-end;
+}
+.table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+.table th, .table td{
+    border: 1px solid black;
+    padding : 10px;
+    text-align: center;
+}
+
+
+.popup{
+    position: fixed;
+    background-color: rgba(224, 224, 217, 0.493);
+    padding: 20px;
+    top : 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.popup-body{
+    padding:  40px 20px;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 400px;
+    position: relative;
+}
+.close{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    
+}
+
+td:last-child{
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+td:last-child button{
+    border : 1px solid gray;
+    background-color: transparent;
+    border-radius: 3px;
+    
+}

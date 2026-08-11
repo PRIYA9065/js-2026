@@ -1,0 +1,60 @@
+.container{
+    width: 300px;
+    position: relative;
+    
+}
+video{
+    width: 100%;
+}
+.options{
+    position: absolute;
+    width: 100%;
+    bottom: 8px;
+    cursor: pointer;
+}
+.actions{
+    display: flex;
+    justify-content: space-between;
+}
+.bar{
+    height: 5px;
+    background-color: grey;
+    margin: 10px auto;
+    width : 90%;
+    /* to bubble come in same like as they are block elements we use display */
+    display: flex;
+}
+
+.active-bar{
+    height: 100%;
+    /* initially its width is 0% */
+    width: 0%;
+    border-radius: 2.5px;
+    background-color: blue;
+    position: relative;
+}
+/* .material-symbols-outlined{
+    cursor: pointer;
+} */
+/* Now we create bubble like structure at the end of active bar to achieve that we use psuedo class 
+to extract that element for further scrolling instead of psuedo class we use div element*/
+.bubble{
+    background-color: blue;
+    height: 5px;
+    width: 5px;
+    position: relative;
+    border-radius: 50%;
+    right: 5px;
+    transition: 0.3s;
+}
+.bubble:hover{
+    /* width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    bottom: -2.5px; */
+    /* instead of giving all this we use scale property as it scales in all the direction*/
+    transform: scale(2);
+}
+/* .bar:hover{
+    transform: scale(1.02);
+} */
